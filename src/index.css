@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: #fff8f0;
+  color: #1a0a00;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fff8f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #c0392b;
+  border-radius: 3px;
+}
+
+/* Hero background */
+.hero-bg {
+  background: linear-gradient(135deg, #1a0a00 0%, #6b3a2a 40%, #c0392b 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Food card hover */
+.food-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.food-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(192, 57, 43, 0.15);
+}
+
+/* Badge pulse animation */
+.badge-pulse {
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Navbar blur */
+.nav-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Star color */
+.star-filled {
+  color: #f39c12;
+}
+.star-empty {
+  color: #d1d5db;
+}
